@@ -12,6 +12,8 @@
 
 API 與 [WWPlistStore](https://github.com/<your-name>/WWPlistStore) 一致，需要與後端、網頁或 Defold 等其他平台交換資料時，可直接改用本套件。
 
+https://github.com/user-attachments/assets/48c95f20-2f9e-4ae6-9cc1-96d5bc0e9e77
+
 ## 特色
 
 - 支援任何 `Codable & Sendable` 的型別，巢狀結構可直接使用
@@ -151,6 +153,3 @@ await store.onError { error in
 
 資料達到數千筆以上或需要查詢時，建議改用 SQLite、SwiftData 或 Core Data。
 
-## 授權
-
-MIT License
