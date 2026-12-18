@@ -12,7 +12,7 @@ A lightweight JSON-backed data store. The whole value lives in memory as a `Coda
 
 The API mirrors [WWPlistStore](https://github.com/<your-name>/WWPlistStore), so you can switch to this package when you need to exchange data with a backend, a web client, or another platform such as Defold.
 
-https://github.com/user-attachments/assets/48c95f20-2f9e-4ae6-9cc1-96d5bc0e9e77
+https://github.com/user-attachments/assets/065f15dc-c7bf-40ff-8049-f69fa1b776ad
 
 ## Features
 

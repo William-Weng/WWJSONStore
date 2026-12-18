@@ -12,7 +12,7 @@
 
 API 與 [WWPlistStore](https://github.com/<your-name>/WWPlistStore) 一致，需要與後端、網頁或 Defold 等其他平台交換資料時，可直接改用本套件。
 
-https://github.com/user-attachments/assets/48c95f20-2f9e-4ae6-9cc1-96d5bc0e9e77
+https://github.com/user-attachments/assets/065f15dc-c7bf-40ff-8049-f69fa1b776ad
 
 ## 特色
 
