@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		81077B9330D4C82600C15F54 /* WWJSONStore in Frameworks */ = {isa = PBXBuildFile; productRef = 81077B9230D4C82600C15F54 /* WWJSONStore */; };
+		81077BC830D4D1BC00C15F54 /* WWJSONStore in Frameworks */ = {isa = PBXBuildFile; productRef = 81077BC730D4D1BC00C15F54 /* WWJSONStore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,7 +39,7 @@
 		812A749E307F5FC800287876 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
-				81077B9330D4C82600C15F54 /* WWJSONStore in Frameworks */,
+				81077BC830D4D1BC00C15F54 /* WWJSONStore in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -87,7 +87,7 @@
 			);
 			name = Example;
 			packageProductDependencies = (
-				81077B9230D4C82600C15F54 /* WWJSONStore */,
+				81077BC730D4D1BC00C15F54 /* WWJSONStore */,
 			);
 			productName = Example;
 			productReference = 812A74A1307F5FC800287876 /* Example.app */;
@@ -118,7 +118,7 @@
 			mainGroup = 812A7498307F5FC800287876;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				8177377630D4C4B700E1D880 /* XCLocalSwiftPackageReference "../../@WWJSONStore" */,
+				81077BC630D4D1BC00C15F54 /* XCRemoteSwiftPackageReference "WWJSONStore" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 812A74A2307F5FC800287876 /* Products */;
@@ -365,17 +365,21 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		8177377630D4C4B700E1D880 /* XCLocalSwiftPackageReference "../../@WWJSONStore" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../@WWJSONStore";
+/* Begin XCRemoteSwiftPackageReference section */
+		81077BC630D4D1BC00C15F54 /* XCRemoteSwiftPackageReference "WWJSONStore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/William-Weng/WWJSONStore";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 1.0.0;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		81077B9230D4C82600C15F54 /* WWJSONStore */ = {
+		81077BC730D4D1BC00C15F54 /* WWJSONStore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8177377630D4C4B700E1D880 /* XCLocalSwiftPackageReference "../../@WWJSONStore" */;
+			package = 81077BC630D4D1BC00C15F54 /* XCRemoteSwiftPackageReference "WWJSONStore" */;
 			productName = WWJSONStore;
 		};
 /* End XCSwiftPackageProductDependency section */

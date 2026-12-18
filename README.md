@@ -25,11 +25,6 @@ https://github.com/user-attachments/assets/48c95f20-2f9e-4ae6-9cc1-96d5bc0e9e77
 - All save errors are reported through `onError`, tagged with the strategy that produced them
 - No third-party dependencies
 
-## Requirements
-
-- iOS 16+ / macOS 13+ / tvOS 16+ / watchOS 9+
-- Swift 5.9+
-
 ## Installation
 
 ```swift

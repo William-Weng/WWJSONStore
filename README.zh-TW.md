@@ -24,12 +24,6 @@ https://github.com/user-attachments/assets/48c95f20-2f9e-4ae6-9cc1-96d5bc0e9e77
 - 可設定 `Date` 的編碼方式（預設 ISO 8601）
 - 存檔錯誤統一透過 `onError` 回報，並標明是哪種策略造成的
 - 沒有第三方相依
-
-## 環境需求
-
-- iOS 16+ / macOS 13+ / tvOS 16+ / watchOS 9+
-- Swift 5.9+
-
 ## 安裝
 
 ```swift
